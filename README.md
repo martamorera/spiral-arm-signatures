@@ -8,13 +8,13 @@ Code accompanying the paper **"Kinematic and stellar population signatures of sp
 
 This work uses a high-resolution N-body+SPH simulation of a spiral galaxy to characterise the kinematic, age and metallicity signatures associated with spiral arms, in order to help interpret Gaia data of the Milky Way. This repository contains the code used to map these properties in the R–φ plane of the simulated disc and follow their evolution in time.
 
-`compute_values.py` divides the disc into a polar grid (R, φ) for every snapshot of the simulation and computes, in each bin, a set of stellar properties **normalised by their radial average**. The output is a single array that can be used to build maps of the perturbations over time.
+`scripts/compute_values.py` divides the disc into a polar grid (R, φ) for every snapshot of the simulation and computes, in each bin, a set of stellar properties **normalised by their radial average**. The output is a single array that can be used to build maps of the perturbations over time.
 
 ## Repository contents
 
 | File | Description |
 |------|-------------|
-| `compute_values.py` | Computes the binned, radially normalised variables for each snapshot and saves them as a `.npy` file. |
+| `scripts/compute_values.py` | Computes the binned, radially normalised variables for each snapshot and saves them as a `.npy` file. |
 | `requirements.txt` | Python dependencies. |
 
 ## Method
