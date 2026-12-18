@@ -46,7 +46,3 @@ If you use the simulation, please also cite Debattista et al. (2025, MNRAS, 537,
 ## License
 
 This code is released under the [MIT License](LICENSE). The license applies to the code only, not to the simulation data.
-
-## Contact
-
-Morera, M. — [email]
