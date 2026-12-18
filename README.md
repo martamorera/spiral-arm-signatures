@@ -41,7 +41,7 @@ Kinematic and stellar population signatures of spiral arms:
 periodic and ordered patterns in a simulated galaxy.
 ```
 
-If you use the simulation, please also cite Debattista et al. (2025, MNRAS, 537, 1620).
+If you use the simulation, please also cite [Debattista et al. (2025, MNRAS, 537, 1620)](https://scixplorer.org/abs/2025MNRAS.537.1620D/abstract).
 
 ## License
 
