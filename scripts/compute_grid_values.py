@@ -10,7 +10,7 @@ import time
 snaps = [f"{i:4}" for i in range(1000, 2601)]  # first and last+1 snapshot values
 path_sim =  ' ' # introduce path to where the simulation is stored, end with /
 path_values = ' ' # define the path where the values are going to be save, end with /
-variables = 11  # number of variables we are computing
+variables = 13  # number of variables we are computing
 Rmax = 20.  # maximum radius to make the grid
 Rmin = 0.  # minimum radius to make the grid
 dr = 0.25 # radial step size
