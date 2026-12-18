@@ -1,6 +1,6 @@
-# Kinematic and stellar population signatures of spiral arms
+# spiral-arm-signatures
 
-Code accompanying the paper **"Kinematic and stellar population signatures of spiral arms: periodic and ordered patterns in a simulated galaxy"** (Morera, Antoja, Debattista & Altamirano, in preparation).
+Code accompanying the paper **"Kinematic and stellar population signatures of spiral arms: periodic and ordered patterns in a simulated galaxy"** (M. Morera, T. Antoja, V. Debattista & D. Altamirano, in preparation).
 
 > The paper has not been published yet; it is planned to be submitted to *Astronomy & Astrophysics* in January 2027. A link and the final citation will be added here once it is available.
 
